@@ -4,6 +4,12 @@ PlainDocs helps your AI assistant write guides, how-to steps, READMEs and help p
 
 ![PlainDocs logo](assets/logo.png)
 
+## Demo
+
+![PlainDocs local terminal demo](demos/plaindocs.gif)
+
+Local terminal demo recorded Dec 2026; not tested inside the Grok app. Every command in it was really run in this repo on a Linux computer.
+
 ## Project status: done, pending, uncertain
 **Done**
 - 2026-10-22: v1.0.0 built and pushed to GitHub. Local tests: manifest valid JSON and valid against Cursor's plugin schema, skill and rule front matter valid (`tests/check_frontmatter.py`), and `tests/test_checker.py` confirms the checker flags the "before" example and passes the "after" example.
